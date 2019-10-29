@@ -1,3 +1,4 @@
+# Individual Tables
 ## `users`
 
 | **Column Name**   | **Type** | **Details**                       |
