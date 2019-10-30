@@ -16,11 +16,11 @@ Normalizing state for ease of access in routes.
       '1': {
         id: 1,
         user_id: 1,
-        first_name: "Kara",
-        last_name: "Chen",
-        location_City: "Sacramento",
-        location_Country: "United States",
-        About: "Young aspiring fashion photographer",
+        first_name: 'Kara',
+        last_name: 'Chen',
+        location_City: 'Sacramento,
+        location_Country: "'United States',
+        About: 'Young aspiring fashion photographer',
         website: NA,
         instagram_Username: NA,
         facebook_address: NA,
@@ -33,7 +33,7 @@ Normalizing state for ease of access in routes.
     }
   },
   session: {
-    currentUser: kChan,
+    currentUser: 'kChan',
     errors: []
   }
 }
