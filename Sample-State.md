@@ -31,6 +31,10 @@ Normalizing state for ease of access in routes.
     pictures: {
 
     }
+  },
+  session: {
+  currentUser: kChan,
+  errors: []
   }
 }
 ```
