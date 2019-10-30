@@ -3,45 +3,52 @@
 
 | **Column Name**   | **Type** | **Details**                       |
 |-------------------|----------|-----------------------------------|
-| `user_name`       | string   |                                   |
-| `password_digest` | string   |                                   |
-| `session_token`   | string   |                                   |
-| `id`              | integer  |                                   |
-| `library_id`      | integer  | Links to a library db             |
-| `follows_id`      | integer  | Links to another user. allow null |
+| `user_name`       | string   | not null                          |
+| `password_digest` | string   | not null                          |
+| `session_token`   | string   | not null, unique                  |
+| `id`              | integer  | indexed, not null                 |
+| `library_id`      | integer  | indexed, not null                 |
+| `follows_id`      | integer  | index                             |
 
-## `users_misc`
+  * `library_id` references **`library`** or **gallery** db on id
+  * `follows_id` references **`users_main`** on id (may turn into a separate table later)
+
+## `users_profile`
 
 | **Column Name**      | **Type** | **Details** |
 |----------------------|----------|-------------|
-| `id`                 |          |             |
-| `user_id`            |          |             |
-| `first_name`         | string   |             |
-| `last_name`          | string   |             |
+| `id`                 | integer  | indexed, not null     |
+| `user_id`            | integer  | indexed, not null     |
+| `first_name`         | string   | not null              |
+| `last_name`          | string   | not null              |
 | `location_City`      | string   |             |
 | `location_Country`   | string   |             |
-| `About`              |          |             |
+| `About`              | text     |             |
 | `website`            | string   |             |
 | `instagram_Username` | string   |             |
 | `facebook_address`   | string   |             |
 | `Twitter`            | string   |             |
 
-  * Separately because this is used only for profiles
+  * Separately user table because this is used only for profiles
+  * `user_id` references **`users_main`**. 
 
 
 ## `pictures` 
 
 | **Column Name** | **Type** | **Details** |
 |-----------------|----------|-------------|
-| `id`            | integer  |             |
-| `link`          | string   |             |
-| `views`         | integer  |             |
-| `category`      | string   |             |
-| `gallery_id     | integer  |             |
-| `rating`        | integer  |             |
+| `id`            | integer  | indexed, not null            |
+| `link`          | string   |                              |
+| `views`         | integer  | not null, default 0          |
+| `category`      | string   |                              |
+| `gallery_id     | integer  | indexed, not null            |
+| `rating`        | integer  | not null, default 0          |
 
-## `follows`
+##  
+
+
 
 # Joins Tables
 ##
+A follows table may go here. Need to spend more time planning out all the picture features.
 TODO:  Fill in column details, then review and plan associations
