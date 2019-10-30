@@ -5,7 +5,7 @@ Normalizing state for ease of access in routes.
     usersMain: {
       '1': {
         id: 1,
-        user_name: 'Kchan',
+        user_name: 'Kchen',
         //password_digest: 'EXCLUDE FROM STATE',
         //session_token: 'EXCLUDE FROM STATE',
         library_id: [1, 4, 7],
@@ -33,7 +33,7 @@ Normalizing state for ease of access in routes.
     }
   },
   session: {
-    currentUser: 'kChan',
+    currentUser: 'kChen',
     errors: []
   }
 }
