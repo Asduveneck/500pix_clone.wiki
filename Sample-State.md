@@ -33,8 +33,8 @@ Normalizing state for ease of access in routes.
     }
   },
   session: {
-  currentUser: kChan,
-  errors: []
+    currentUser: kChan,
+    errors: []
   }
 }
 ```
