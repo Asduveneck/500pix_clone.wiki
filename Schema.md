@@ -10,7 +10,7 @@
 | `library_id`      | integer  | Links to a library db             |
 | `follows_id`      | integer  | Links to another user. allow null |
 
-## `users general/misc`
+## `users_misc`
 
 | **Column Name**      | **Type** | **Details** |
 |----------------------|----------|-------------|
