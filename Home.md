@@ -6,4 +6,5 @@ Here are some useful links to other parts of the wiki:
   * [MVP](MVP)
   * [schema](schema)
   * [Sample State](sample-state) 
-  * [Backend Routes] (backend-routes)
+  * [Backend Routes](backend-routes)
+  * [Frontend Routes] (frontend-routes)
