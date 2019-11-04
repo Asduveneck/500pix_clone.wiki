@@ -41,7 +41,7 @@
 | `link`          | string   |                              |
 | `views`         | integer  | not null, default 0          |
 | `category`      | string   |                              |
-| `gallery_id     | integer  | indexed, not null            |
+| `gallery_id`    | integer  | indexed, not null            |
 | `rating`        | integer  | not null, default 0          |
 
 ##  
@@ -51,4 +51,5 @@
 # Joins Tables
 ##
 A follows table may go here. Need to spend more time planning out all the picture features.
-TODO:  Fill in column details, then review and plan associations
+A table linking users to photo id.
+A table linking photo_id to gallery_id and user_id. (Both so a gallery can be unique). 
