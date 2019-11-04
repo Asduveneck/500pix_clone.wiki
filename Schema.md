@@ -52,4 +52,4 @@
 ##
 A follows table may go here. Need to spend more time planning out all the picture features.
 A table linking users to photo id.
-A table linking photo_id to gallery_id and user_id. (Both so a gallery can be unique). 
+A table linking photo_id to gallery_id and user_id. (Both ids so a gallery can be unique). 
