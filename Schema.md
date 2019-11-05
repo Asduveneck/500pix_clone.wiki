@@ -27,9 +27,13 @@
 | **Column Name** | **Type** | **Details**                     |
 |-----------------|----------|---------------------------------|
 | `id`            | integer  | primary key, indexed, not null  |
-| `gallery_id`    | integer  | foreign_key, indexed            |
 | `views`         | integer  | not null, default 0             |
 | `rating`        | integer  | not null, default 0             |
+| `title`         | `string` | not null                        |
+| `description`   | `text`   |                                 |
+| `user_id`       | `integer`| foreign key, indexed, not null  |
+
+  * `user_id` references **`users`**
 
 ## `categories`
 
@@ -44,6 +48,9 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
 | `gallery`       | `string`  | not null, indexed,             |
+| `user_id`       | `integer`| foreign key, indexed, not null  |
+
+  * `user_id` references **`users`**
 
 # Joins Tables
 
@@ -84,7 +91,8 @@
   * `user_id` references **`users`**. 
   * `photo_id` references **`pictures`**
   * `gallery_id` references **`galleries`**
-  Might split in two; user:gallery and gallery:photos
+
+  This will probably be replaced as a has-many through association.
 
 
 A table linking users to photo id.
