@@ -10,16 +10,10 @@ Normalizing state for ease of access in routes.
         //session_token: 'EXCLUDE FROM STATE',
         library_id: [1, 4, 7],
         follows_id: [ 2, 3, 5, 19]
-      }
-    },
-    usersMisc: {
-      '1': {
-        id: 1,
-        user_id: 1,
         first_name: 'Kara',
         last_name: 'Chen',
-        location_City: 'Sacramento,
-        location_Country: "'United States',
+        location_City: 'Sacramento',
+        location_Country: 'United States',
         About: 'Young aspiring fashion photographer',
         website: NA,
         instagram_Username: NA,
@@ -29,8 +23,30 @@ Normalizing state for ease of access in routes.
     },
 
     pictures: {
+      '1': {
+        id: 1,
+        gallery_id: null
+        views: 5,
+        rating: 77,
+        gallery_id: [3, 4],
+      }
+    },
 
-    }
+    categories: {
+      '1': {
+        id: 1,
+        category: 'wildlife',
+      }
+    },
+
+    galleries: {
+      '1': {
+        id: 1,
+        gallery: 'Birds',
+        user_id: 1
+      }
+    },
+
   },
   session: {
     currentUser: 'kChen',
