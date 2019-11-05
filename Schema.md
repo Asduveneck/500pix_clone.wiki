@@ -29,7 +29,6 @@
 | `id`            | integer  | indexed, not null                |
 | `link`          | string   |                                  |
 | `views`         | integer  | not null, default 0              |
-| `category`      | string   |                                  |
 | `gallery_id`    | integer  | foreign_key, indexed, not null   |
 | `rating`        | integer  | not null, default 0              |
 
@@ -38,7 +37,7 @@
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
-| `category`      | `string`  |                                |
+| `category`      | `string`  | not null, indexed              |
 
 
 # Joins Tables
