@@ -43,6 +43,7 @@
 
 ## `follows`:
 **linking `users` and `followers`** 
+
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
@@ -54,6 +55,7 @@
 
 ## `photo_categories`:
 **linking `pictures` and `categories`**
+
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
