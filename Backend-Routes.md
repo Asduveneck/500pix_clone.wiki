@@ -3,11 +3,9 @@
 
 ## API Endpoints
  
-#### `users_main`
-  * `POST /api/users_main`: creates a new user.
-
-#### `users_profile`
-  * `GET /api/users_profile`: returns a user's page. 
+#### `users`
+  * `POST /api/users`: creates a new user.
+  * `GET /api/users/id`: returns a user's page. 
 
 #### `sessions` 
   * `POST /api/session`: Log in a user with valid credentials
