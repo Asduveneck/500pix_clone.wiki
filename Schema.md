@@ -31,13 +31,19 @@
 | `views`         | integer  | not null, default 0             |
 | `rating`        | integer  | not null, default 0             |
 
-## `category`
+## `categories`
 
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
 | `category`      | `string`  | not null, indexed              |
 
+## `galleries`
+
+| **Column Name** | **Type**  | **Details**                    |
+|-----------------|-----------|--------------------------------|
+| `id`            | `integer` | primary key, indexed, not null |
+| `gallery`       | `string`  | not null, indexed,             |
 
 # Joins Tables
 
@@ -64,6 +70,22 @@
 
   * `category_id` references **`categories`**
   * `photo_id` references **`pictures`**
+
+## `users_photo_categories`: 
+**linking users to `galleries`, `pictures`, and `categories`**
+
+| **Column Name** | **Type**  | **Details**                    |
+|-----------------|-----------|--------------------------------|
+| `id`            | `integer` | primary key, indexed, not null |
+| `user_id`       | `integer` | foreign_key, indexed           |
+| `photo_id`      | `integer` | foreign_key, indexed           |
+| `gallery_id`    | `integer` | foreign_key, indexed           |
+
+  * `user_id` references **`users`**. 
+  * `photo_id` references **`pictures`**
+  * `gallery_id` references **`galleries`**
+
+
 
 A table linking users to photo id.
 A table linking photo_id to gallery_id and user_id. (Both ids so a gallery can be unique). 
