@@ -41,7 +41,8 @@
 
 # Joins Tables
 
-## `follows`: linking `users` and `followers` 
+## `follows`:
+**linking `users` and `followers`** 
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
@@ -51,7 +52,8 @@
   * `user_id` references **`users`**. 
   * `follows_id` references **`users`**. 
 
-## `photo_categories`: linking `pictures` and `categories`
+## `photo_categories`:
+**linking `pictures` and `categories`**
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
 | `id`            | `integer` | primary key, indexed, not null |
