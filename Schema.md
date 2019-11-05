@@ -24,13 +24,12 @@
 
 ## `pictures` 
 
-| **Column Name** | **Type** | **Details**                      |
-|-----------------|----------|----------------------------------|
-| `id`            | integer  | indexed, not null                |
-| `link`          | string   |                                  |
-| `views`         | integer  | not null, default 0              |
-| `gallery_id`    | integer  | foreign_key, indexed, not null   |
-| `rating`        | integer  | not null, default 0              |
+| **Column Name** | **Type** | **Details**                     |
+|-----------------|----------|---------------------------------|
+| `id`            | integer  | primary key, indexed, not null  |
+| `gallery_id`    | integer  | foreign_key, indexed            |
+| `views`         | integer  | not null, default 0             |
+| `rating`        | integer  | not null, default 0             |
 
 ## `category`
 
