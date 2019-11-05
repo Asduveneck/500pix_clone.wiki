@@ -28,6 +28,8 @@ Normalizing state for ease of access in routes.
         gallery_id: null
         views: 5,
         rating: 77,
+        title: 'Woman in Red',
+        description: 'Model shoot at the SF Fashion Show',
         gallery_id: [3, 4],
       }
     },
