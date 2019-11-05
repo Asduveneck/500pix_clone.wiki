@@ -84,7 +84,7 @@
   * `user_id` references **`users`**. 
   * `photo_id` references **`pictures`**
   * `gallery_id` references **`galleries`**
-
+  Might split in two; user:gallery and gallery:photos
 
 
 A table linking users to photo id.
