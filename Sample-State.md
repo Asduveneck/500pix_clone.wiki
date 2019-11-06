@@ -2,7 +2,7 @@ Normalizing state for ease of access in routes.
 ```javascript
 {
   entities: {
-    usersMain: {
+    users: {
       '1': {
         id: 1,
         user_name: 'Kchen',
