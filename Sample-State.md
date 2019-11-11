@@ -1,4 +1,19 @@
-Normalizing state for ease of access in routes.
+## Summary Version from Root Reducer:
+```javascript
+  {
+    entities: {
+      users: {}
+    },
+    session: {
+      id: null
+    },
+    errors: {
+      session: []
+    }
+  }
+```
+
+## Examples
 ```javascript
 {
   entities: {
