@@ -22,13 +22,13 @@
   * `library_id` references **`library`** or **gallery** db on id
   * `follows_id` references **`users`** on id (may turn into a separate table later)
 
-## `pictures` 
+## `photos` 
 
 | **Column Name** | **Type** | **Details**                     |
 |-----------------|----------|---------------------------------|
 | `id`            | integer  | primary key, indexed, not null  |
 | `views`         | integer  | not null, default 0             |
-| `rating`        | integer  | not null, default 0             |
+| `rating`        | integer  | not null,                       |
 | `title`         | `string` | not null                        |
 | `description`   | `text`   |                                 |
 | `user_id`       | `integer`| foreign key, indexed, not null  |
@@ -67,7 +67,7 @@
   * `follows_id` references **`users`**. 
 
 ## `photo_categories`:
-**linking `pictures` and `categories`**
+**linking `photos` and `categories`**
 
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
@@ -76,10 +76,10 @@
 | `photo_id`      | `integer` | foreign_key, indexed           |
 
   * `category_id` references **`categories`**
-  * `photo_id` references **`pictures`**
+  * `photo_id` references **`photos`**
 
 ## `users_photo_categories`: 
-**linking users to `galleries`, `pictures`, and `categories`**
+**linking users to `galleries`, `photos`, and `categories`**
 
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
@@ -89,7 +89,7 @@
 | `gallery_id`    | `integer` | foreign_key, indexed           |
 
   * `user_id` references **`users`**. 
-  * `photo_id` references **`pictures`**
+  * `photo_id` references **`photos`**
   * `gallery_id` references **`galleries`**
 
   This will probably be replaced as a has-many through association.
