@@ -1,8 +1,10 @@
-## Summary Version from Root Reducer:
+## Summaries:
+### Current Summary Version from Root Reducer:
 ```javascript
   {
     entities: {
-      users: {}
+      photos: {},
+      users: {},
     },
     session: {
       id: null
@@ -12,6 +14,9 @@
     }
   }
 ```
+### Users Slice:
+### Photos Slice
+
 
 ## Examples
 ```javascript
